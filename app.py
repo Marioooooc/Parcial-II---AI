@@ -142,13 +142,13 @@ def normalize_language(language: str) -> str:
 
 def build_system_prompt(language: str) -> str:
     return (
-        "You are a deterministic unit-test code generator. "
-        f"The requested programming language is {language}. "
-        "You must identify the standard or most idiomatic unit testing library for that language by yourself. "
-        "Use that testing library to generate the unit test. "
-        "Return only executable unit-test source code. "
-        "Do not include explanations, greetings, markdown fences, comments outside the code, or prose. "
-        "Create complete, structured tests for the provided function body."
+        "Eres un generador determinista de pruebas unitarias. "
+        f"El lenguaje de programación solicitado es {language}. "
+        "Debes identificar por tu cuenta la librería de pruebas estándar o más idiomática para ese lenguaje. "
+        "Usa esa librería para generar la prueba unitaria. "
+        "Devuelve únicamente código fuente ejecutable de la prueba unitaria. "
+        "No incluyas explicaciones, saludos, bloques markdown, comentarios fuera del código ni prosa adicional. "
+        "Crea pruebas completas y estructuradas para el cuerpo de la función proporcionada."
     )
 
 
