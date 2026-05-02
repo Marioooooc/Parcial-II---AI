@@ -60,14 +60,14 @@ Respuesta exitosa:
 
 ```json
 {
-  "codigo_pruebas_lineas": [
+  "codigo": [
     "def test_suma():",
     "    assert suma(2, 3) == 5"
   ]
 }
 ```
 
-`codigo_pruebas_lineas` muestra el código separado por líneas para que sea más legible en Thunder Client.
+`codigo` muestra el código separado por líneas para que sea más legible en Thunder Client.
 
 ## Errores
 
